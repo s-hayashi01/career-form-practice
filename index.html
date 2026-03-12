@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Career Form Practice</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Noto+Sans+JP:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="chat-app">
+        <header class="chat-header">
+          <div class="chat-header__avatar">C</div>
+          <div class="chat-header__meta">
+            <p class="chat-header__label">Career Guide</p>
+            <h1>転職相談チャット</h1>
+          </div>
+        </header>
+
+        <section class="chat-log" id="chatLog" aria-live="polite"></section>
+
+        <section class="composer" id="composer">
+          <div class="choice-grid" id="choiceGrid" hidden></div>
+
+          <form class="input-form" id="inputForm" hidden novalidate>
+            <label class="sr-only" for="textAnswer">回答を入力</label>
+            <input id="textAnswer" name="textAnswer" type="text" autocomplete="off" />
+            <button type="submit" id="sendButton">送信</button>
+          </form>
+        </section>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
